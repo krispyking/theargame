@@ -170,6 +170,16 @@ button:active { transform: translateY(0); }
 }
 
 #lobby-error { color: #ff6b9d; font-size: 0.82rem; margin-top: 8px; min-height: 16px; display: block; }
+.lobby-social {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+  margin-top: 16px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.09);
+}
+.lobby-social a {
+  color: rgba(255,255,255,0.58); font-size: 0.74rem; letter-spacing: 0.02em;
+  text-decoration: none; padding: 5px 9px; border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 999px; transition: color 0.15s, border-color 0.15s;
+}
+.lobby-social a:hover, .lobby-social a:focus-visible { color: #c77dff; border-color: rgba(199,125,255,0.5); }
 
 /* ── Waiting ── */
 #waiting h2 { font-size: 1.35rem; font-weight: 700; margin-bottom: 6px; }
