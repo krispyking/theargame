@@ -1,0 +1,40 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Tiger QR with stripes -->
+  <defs>
+    <style>
+      .qr-frame { stroke: #000; stroke-width: 2; fill: none; }
+      .qr-body { fill: #000; }
+      .qr-stripe { stroke: white; stroke-width: 6; fill: none; stroke-linecap: round; }
+      .qr-eyes { fill: white; }
+      .qr-pupil { fill: #000; }
+      .qr-feature { fill: white; }
+    </style>
+  </defs>
+  
+  <!-- QR frame -->
+  <circle cx="100" cy="100" r="85" class="qr-frame"/>
+  
+  <!-- Main head -->
+  <circle cx="100" cy="100" r="70" class="qr-body"/>
+  
+  <!-- Stripes -->
+  <line x1="70" y1="70" x2="60" y2="60" class="qr-stripe"/>
+  <line x1="130" y1="70" x2="140" y2="60" class="qr-stripe"/>
+  <line x1="60" y1="100" x2="40" y2="100" class="qr-stripe"/>
+  <line x1="140" y1="100" x2="160" y2="100" class="qr-stripe"/>
+  
+  <!-- Eyes (large and fierce) -->
+  <circle cx="85" cy="85" r="12" class="qr-eyes"/>
+  <circle cx="115" cy="85" r="12" class="qr-eyes"/>
+  
+  <!-- Pupils -->
+  <circle cx="85" cy="88" r="6" class="qr-pupil"/>
+  <circle cx="115" cy="88" r="6" class="qr-pupil"/>
+  
+  <!-- Nose -->
+  <circle cx="100" cy="110" r="6" class="qr-feature"/>
+  
+  <!-- Mouth -->
+  <path d="M 100 110 Q 90 125 80 120" class="qr-stripe"/>
+  <path d="M 100 110 Q 110 125 120 120" class="qr-stripe"/>
+</svg>
