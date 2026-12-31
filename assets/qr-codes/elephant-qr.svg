@@ -1,0 +1,31 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Elephant QR profile -->
+  <defs>
+    <style>
+      .qr-frame { stroke: #000; stroke-width: 2; fill: none; }
+      .qr-body { fill: #000; }
+      .qr-detail { stroke: #000; stroke-width: 2; fill: none; stroke-linecap: round; }
+      .qr-eyes { fill: white; }
+      .qr-pupil { fill: #000; }
+    </style>
+  </defs>
+  
+  <!-- QR frame -->
+  <ellipse cx="100" cy="100" rx="80" ry="85" class="qr-frame"/>
+  
+  <!-- Main body -->
+  <ellipse cx="100" cy="100" rx="65" ry="70" class="qr-body"/>
+  
+  <!-- Trunk -->
+  <path d="M 85 120 Q 70 140 65 170" class="qr-detail" stroke-width="12"/>
+  
+  <!-- Ear -->
+  <ellipse cx="140" cy="90" rx="30" ry="50" class="qr-body" opacity="0.6"/>
+  
+  <!-- Eye -->
+  <circle cx="95" cy="85" r="8" class="qr-eyes"/>
+  <circle cx="95" cy="85" r="4" class="qr-pupil"/>
+  
+  <!-- Tusk -->
+  <path d="M 95 140 Q 90 155 92 170" class="qr-detail" stroke-width="6"/>
+</svg>
