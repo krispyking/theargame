@@ -1,0 +1,39 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Giraffe QR with tall neck -->
+  <defs>
+    <style>
+      .qr-body { fill: #000; }
+      .qr-feature { fill: #000; }
+      .qr-detail { stroke: #000; stroke-width: 2; stroke-linecap: round; }
+      .qr-eyes { fill: white; }
+      .qr-pupil { fill: #000; }
+      .qr-spot { fill: white; opacity: 0.4; }
+    </style>
+  </defs>
+  
+  <!-- Body -->
+  <circle cx="100" cy="160" r="35" class="qr-body"/>
+  
+  <!-- Neck -->
+  <rect x="90" y="80" width="20" height="80" class="qr-body"/>
+  
+  <!-- Head -->
+  <circle cx="100" cy="70" r="25" class="qr-body"/>
+  
+  <!-- Horns -->
+  <line x1="90" y1="45" x2="85" y2="25" class="qr-detail"/>
+  <line x1="110" y1="45" x2="115" y2="25" class="qr-detail"/>
+  
+  <!-- Spots on neck -->
+  <circle cx="95" cy="100" r="6" class="qr-spot"/>
+  <circle cx="105" cy="120" r="6" class="qr-spot"/>
+  <circle cx="95" cy="140" r="6" class="qr-spot"/>
+  
+  <!-- Eyes -->
+  <circle cx="95" cy="65" r="5" class="qr-eyes"/>
+  <circle cx="105" cy="65" r="5" class="qr-eyes"/>
+  
+  <!-- Pupils -->
+  <circle cx="95" cy="66" r="2" class="qr-pupil"/>
+  <circle cx="105" cy="66" r="2" class="qr-pupil"/>
+</svg>
